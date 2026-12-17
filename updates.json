@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-alpha.18",
-  "notes": "CreAilo v0.1.0-alpha.18\n\n- 創作夥伴可規劃可編輯的 Webtoon 長卷，依劇情安排分段、捲動留白和逐格 Prompt，支援切片輸出。\n- 改善專案開啟與 Section 分頁切換速度。\n- 自動放置的 Function 卡片會避開 Frame。框選時可滾動畫布延伸選取範圍。\n- 改善對白尾尖描邊。自動排版時會保留尾尖落在框內的對白文字。\n- 更新 CreAilo 管理的 Codex CLI 至 0.172.0。\n",
+  "version": "1.0.0-beta.1",
+  "notes": "CreAilo v1.0.0-beta.1\n\n- 改善同一專案內的 Section 分頁切換，並新增背景工作區的睡眠時間設定。\n- 圖片拖入或拖出 Frame 與 Panel 時，會立即顯示對應的預覽。放開滑鼠後套用圖層歸屬。",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/leoncc0118/CreAilo/releases/download/v0.1.0-alpha.18/CreAilo-v0.1.0-alpha.18-Windows-x64-Setup.exe",
-      "size": 19590416,
-      "sha256": "6b951f3c222e24f12cf7f72cd0e9edbc7db7685e151db5fbd803538afb1e00ea"
+      "url": "https://github.com/leoncc0118/CreAilo/releases/download/v1.0.0-beta.1/CreAilo-v1.0.0-beta.1-Windows-x64-Setup.exe",
+      "size": 19592149,
+      "sha256": "107cc949563747aab81e0fa011b08dafbedf47807a9bfe5f15e11307c85fc38a"
     },
     "macos-arm64": {
-      "url": "https://github.com/leoncc0118/CreAilo/releases/download/v0.1.0-alpha.18/CreAilo-v0.1.0-alpha.18-macOS-arm64.zip",
-      "size": 18460044,
-      "sha256": "c5de70fb624fc850704a59638d624fdbc4907c9eb887697b83ea0040393bffbc"
+      "url": "https://github.com/leoncc0118/CreAilo/releases/download/v1.0.0-beta.1/CreAilo-v1.0.0-beta.1-macOS-arm64.zip",
+      "size": 18463838,
+      "sha256": "fd52a4953d98dbf9812a861c3b700e3a350e4ba012ae540ab0b4b32eb18ef9a8"
     }
   }
 }
